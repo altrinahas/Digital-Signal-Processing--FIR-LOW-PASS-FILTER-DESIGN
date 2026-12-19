@@ -64,4 +64,4 @@ grid on;
 <img width="562" height="506" alt="dsp_exp_3" src="https://github.com/user-attachments/assets/10ccf3ea-fb52-41e9-b284-5a6c8f73f22e" />
 
 ## RESULT:
-Thus, the design of Low Pass FIR digital filter using Blackman Window was performed and the magnitude spectrum was plotted. The output waveform was verified successfully.
+<img width="1156" height="867" alt="WhatsApp Image 2026-12-19 at 11 11 47 AM (1)" src="https://github.com/user-attachments/assets/b158c3e0-c89c-46be-96a9-001939c5def1" />
